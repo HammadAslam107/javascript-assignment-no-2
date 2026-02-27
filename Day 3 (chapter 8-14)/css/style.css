@@ -1,0 +1,60 @@
+.footer{
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+
+body{
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+main{
+    flex: 1 0 auto;
+}
+
+#container-1{
+    padding-top: 10px;
+}
+
+#card-1{
+    border: 1px solid black;
+    /* min-height: 15vh; */
+}
+
+#Concatenatesomestring{
+    margin-top: 5px;
+}
+#AddNameFromUser{
+    margin-top: 3px;
+}
+#ComprisionOperator{
+    margin-top: 3px;
+}
+#IfElseIf{
+    margin-top: 3px;
+}
+#TestingTestOfCondition{
+    margin-top: 3px;
+}
+#ifStatementNested{
+    margin-top: 3px;
+}
+#Login{
+    margin-top: 3px;
+}
+/* card-2 */
+.card-2{
+    border: 1px solid black;
+    width: 100%;
+    min-height: 10vh;
+}
+
+#button-1{
+    margin-top: 20px;
+}
+#button-2{
+    margin-top: 20px;
+}
